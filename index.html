@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Async Posts Viewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Lab Activity 4</p>
+        <h1>Async Posts Viewer</h1>
+        <p>Posts are loaded from JSONPlaceholder using modern JavaScript.</p>
+      </div>
+      <button id="refresh-button" type="button">Refresh posts</button>
+    </header>
+
+    <p id="status" class="status" role="status" aria-live="polite">Loading posts...</p>
+    <section id="posts" class="posts" aria-label="Fetched posts"></section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

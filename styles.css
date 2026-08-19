@@ -1,0 +1,104 @@
+:root {
+  color: #1f2933;
+  background: #f4f6f8;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page-shell {
+  width: min(100% - 2rem, 960px);
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.page-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 .35rem;
+  color: #536b80;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #12324a;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.page-header p:last-child {
+  margin: .5rem 0 0;
+}
+
+button {
+  border: 0;
+  border-radius: 4px;
+  padding: .7rem 1rem;
+  color: #fff;
+  background: #176b87;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+button:hover,
+button:focus-visible {
+  background: #0f536a;
+}
+
+.status {
+  margin: 0 0 1rem;
+  color: #536b80;
+}
+
+.status.error {
+  color: #a33a35;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.post {
+  min-height: 160px;
+  padding: 1.2rem;
+  border: 1px solid #d9e0e6;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.post h2 {
+  margin: 0 0 .7rem;
+  color: #12324a;
+  font-size: 1.05rem;
+  text-transform: capitalize;
+}
+
+.post p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    align-items: start;
+    flex-direction: column;
+  }
+}
